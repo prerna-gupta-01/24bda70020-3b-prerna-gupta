@@ -1,36 +1,62 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Library Management System
 
-## Getting Started
+## Experiment 3
 
-First, run the development server:
+## About the Project
+This project is a simple **Library Management System** developed using **Next.js, React, TypeScript, and Tailwind CSS**.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+The application allows users to add, delete, and search books.  
+All book data is stored in **browser local storage**, so it remains saved even after refreshing the page.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+This project was developed and tested locally using **Visual Studio Code**.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Tech Stack
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- Browser Local Storage
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## Folder Structure
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Library-Management-System/
+├── app/
+│   ├── layout.tsx
+│   ├── page.tsx
+│   └── globals.css
+├── components/
+├── public/
+├── package.json
+├── tsconfig.json
+└── README.md
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## How the Project Works
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- The user enters a book title and author name.
+- Clicking **Add Book** adds the book to the list.
+- The list of books is displayed on the screen.
+- The user can delete any book.
+- A search field filters books in real time.
+- Books are saved in local storage so they remain after refresh.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+## Implementation Details
+
+### Layout (layout.tsx)
+Defines the basic HTML structure and wraps all pages of the application.
+
+```tsx
+export default function RootLayout({ children }) {
+  return (
+    <html lang="en">
+      <body>{children}</body>
+    </html>
+  );
+}
